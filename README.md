@@ -44,10 +44,4 @@ cssec source code
 * [doomschooler](https://github.com/marcosenarillos/doomschooler) - academic doomscrolling website
 * [lockininator](https://github.com/marcosenarillos/lockininator) - productivity python program
 
-## 📩
-
-</a>  <img src="https://github.com/marcosenarillos/marcosenarillos/blob/main/icons/gmail.png?raw=true" alt="GMail" width="20" height="20"/> [marcosenarillos@gmail.com](mailto:marcosenarillos@gmail.com) </a>
-
-</a>  <img src="https://github.com/marcosenarillos/marcosenarillos/blob/main/icons/linkedin.png?raw=true" alt="LinkedIn" width="20" height="20"/> [Marco Sebastian Senarillos](https://www.linkedin.com/in/marco-senarillos/) </a>
-
 ----
