@@ -38,7 +38,7 @@ cssec source code
 <br/>
 <br/>
 
-<a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=marcosenarillos&theme=github-dark-blue&hide_border=true&border_radius=5" alt="GitHub Streak" /></a>
+<a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats-eight.vercel.app/?user=marcosenarillos&theme=github-dark-blue&hide_border=true&border_radius=5" alt="GitHub Streak" /></a>
 ## 🛠️ 
 * [acadsistant](https://github.com/marcosenarillos/acadsistant) - academic planner website
 * [doomschooler](https://github.com/marcosenarillos/doomschooler) - academic doomscrolling website
