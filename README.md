@@ -40,7 +40,7 @@ cssec source code
 
 <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats-eight.vercel.app/?user=marcosenarillos&theme=github-dark-blue&hide_border=true&border_radius=5" alt="GitHub Streak" /></a>
 ## 🛠️ 
-* [acadsistant](https://github.com/marcosenarillos/acadsistant) - academic planner website
+* [addussistant](https://github.com/marcosenarillos/addussistant) - addu student tools suite
 * [doomschooler](https://github.com/marcosenarillos/doomschooler) - academic doomscrolling website
 * [lockininator](https://github.com/marcosenarillos/lockininator) - productivity python program
 
